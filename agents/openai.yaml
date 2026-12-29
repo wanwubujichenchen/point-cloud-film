@@ -1,0 +1,4 @@
+interface:
+  display_name: "暗场点线叙事"
+  short_description: "把故事拍成有纵深的点云与线描短片，按帧和听感迭代并交付"
+  default_prompt: "请用 $point-cloud-film 把我的故事设计成暗场点线短片，先选最能检验空间和情绪的片段做动态试镜。"

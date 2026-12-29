@@ -1,0 +1,14 @@
+{
+  "title": "回灯 · 无声动态试镜",
+  "fps": "24",
+  "frames": 288,
+  "size": [1280, 600],
+  "sample_rate": 48000,
+  "audio": "none",
+  "segments": [
+    {"id": "pier", "start": 0, "stop": 96, "beat": "沿栈桥看向黑着的灯塔"},
+    {"id": "lens", "start": 96, "stop": 180, "beat": "近看灯室亮起，光束扫向海面"},
+    {"id": "answer", "start": 180, "stop": 288, "beat": "从灯塔附近看向海面，远船亮起一盏小灯"}
+  ],
+  "edits": []
+}
